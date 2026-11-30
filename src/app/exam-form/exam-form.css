@@ -1,0 +1,66 @@
+.exam-wrap {
+  font-family: Roboto, sans-serif;
+  padding: 8px 0;
+}
+
+.exam-meta {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 16px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.exam-highlight {
+  color: #1867c0;
+  font-weight: 600;
+}
+
+.exam-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.exam-card-title {
+  background: #f5f5f5;
+  padding: 12px 16px;
+  font-weight: 700;
+  font-size: 15px;
+  color: #333;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.exam-table-wrap {
+  overflow-x: auto;
+}
+
+.exam-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.exam-table th {
+  background: #f5f5f5;
+  padding: 10px 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 1px solid #ddd;
+  white-space: nowrap;
+}
+
+.exam-table td {
+  padding: 10px 12px;
+  color: #444;
+  border-bottom: 1px solid #eee;
+  vertical-align: top;
+  line-height: 1.5;
+}
+
+.exam-table tbody tr:hover {
+  background: #f9f9f9;
+}
